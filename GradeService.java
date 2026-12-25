@@ -7,5 +7,5 @@ public class GradeService {
 
     static double max(double[] g) { double m = 0; for (double x : g) if (x > m) m = x; return m; }
 
-    // limit
+    static boolean isPassed(double s) { return s >= 40; }
 }
