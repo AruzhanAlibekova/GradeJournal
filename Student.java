@@ -3,6 +3,6 @@ public class Student {
     double score = 90;
 
     double gpa() {
-        return score / 100 * 4.0;
+        return score / 100 * 5.0;
     }
 }
