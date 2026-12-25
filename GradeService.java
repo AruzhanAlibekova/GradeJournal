@@ -5,7 +5,7 @@ public class GradeService {
         return grades.length == 0 ? 0 : sum / grades.length;
     }
 
-    // max
+    static double max(double[] g) { double m = 0; for (double x : g) if (x > m) m = x; return m; }
 
     // limit
 }
